@@ -5,3 +5,11 @@ __pycache__/
 *.egg-info/
 .venv/
 unifiprotect_timeline.zip
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
